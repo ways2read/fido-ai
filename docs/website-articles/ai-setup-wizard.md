@@ -61,7 +61,7 @@ If you choose Marker and haven't entered your own Datalab key, the wizard walks 
 
 ## The last page
 
-The wizard finishes by listing what Fido will use for each kind of task, and says where your documents will go: to a named cloud provider, to your organisation's server, or nowhere because they stay on your computer. If you chose Marker, it also says that PDFs are sent to Datalab to be converted. If you entered an unlock code but would rather keep documents local, there is a **Use a different option** button.
+The wizard finishes by listing what Fido will use for each kind of task, and says where your documents will go: to a named cloud provider, to your organisation's server, or nowhere because they stay on your computer. If you chose Marker, it also says that PDFs are sent to Datalab to be converted.
 
 Everything the wizard sets is an ordinary Fido setting, so you can review or change any of it later in Settings. Other specialist PDF services, such as Mistral OCR, can be added there too.
 
@@ -71,10 +71,10 @@ DAISY has no legal or financial interest in the AI services you choose to use wi
 
 ## Keeping an eye on costs
 
-- **OpenRouter:** in Settings, the **Check usage** button next to your OpenRouter key shows what Fido's key has spent and its remaining limit, with a link to OpenRouter's credits page. It only works with your own key, not one that comes with an unlock code.
+- **OpenRouter:** in Settings, the **Check usage** button next to your OpenRouter key shows what Fido's key has spent and its remaining limit, with a link to OpenRouter's credits page.
 - **Datalab:** Datalab shows usage and remaining credit only on its own website, so the **Check usage** button next to your Datalab key in Settings opens Datalab's dashboard.
 - **After a Marker conversion**, the cost report shows what Datalab actually charged for that PDF, not an estimate.
-- **If your Datalab credit runs out**, Fido says so plainly and offers to open Datalab's dashboard to add credit. If the Datalab key came with your unlock code, Fido suggests contacting whoever gave you the code, or entering your own key in Settings.
+- **If your Datalab credit runs out**, Fido says so plainly and offers to open Datalab's dashboard to add credit.
 
 ## Accessibility
 
