@@ -65,6 +65,10 @@ The wizard finishes by listing what Fido will use for each kind of task, and say
 
 Everything the wizard sets is an ordinary Fido setting, so you can review or change any of it later in Settings. Other specialist PDF services, such as Mistral OCR, can be added there too.
 
+## Your agreement is with the provider
+
+DAISY has no legal or financial interest in the AI services you choose to use with Fido. Any agreement, account, payment or terms of use is between you and the company that provides the service, whether that is OpenRouter, Datalab, a cloud AI provider, or your own organisation. DAISY doesn't receive money from them. The wizard is there to help you get up and running quickly, so you can get on with making accessible content. Please read each provider's terms, including how it handles your data, before you rely on it.
+
 ## Keeping an eye on costs
 
 - **OpenRouter:** in Settings, the **Check usage** button next to your OpenRouter key shows what Fido's key has spent and its remaining limit, with a link to OpenRouter's credits page. It only works with your own key, not one that comes with an unlock code.
