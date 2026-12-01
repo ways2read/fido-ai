@@ -20,6 +20,16 @@ On the basis of member evaluations, we can consider integrating some of these ar
 -	The user can select from a choice of Gen-AI services for preferred functionality, costs and policy compliance.
 -	Gen-AI services from Anthropic, Google, OpenAI and DeepSeek are currently supported, with local GenAI support at the research stage.
 
+## Contributing: website articles
+The articles that describe how Fido works are kept in this repository so that contributors can write, review and improve them. They are Markdown files in [docs/website-articles](docs/website-articles):
+
+-	[Set up AI in Fido, one question at a time](docs/website-articles/ai-setup-wizard.md)
+-	[Repairing Headings in EPUB 3: How Fido Approaches It](docs/website-articles/epub-heading-repair.md)
+-	[Adding Print Page Numbers to EPUB 3 from a Source PDF: How Fido Approaches It](docs/website-articles/epub-page-numbers-from-pdf.md)
+-	[Using Computer Vision to Map Print Page Numbers in PDFs: How Fido Approaches It](docs/website-articles/page-number-detection-and-page-mapping.md)
+
+To suggest a change, open a pull request against `main`. To report a problem or propose a new article, open an issue.
+
 ## Questions and Answers
 Q: What AI did DAISY develop?
 
