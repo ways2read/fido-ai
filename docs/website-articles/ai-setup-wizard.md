@@ -57,7 +57,7 @@ After you connect a key, OpenRouter or a server, the wizard asks how Fido should
 - Fido's built-in PDF conversion on your computer (reads scans, sends nothing anywhere, one-off download)
 - Basic conversion without AI (fast and private, but only for PDFs that already contain text)
 
-If you choose Marker and haven't entered your own Datalab key, the wizard walks you through getting one: it opens Datalab's site, you paste the key, and Fido tests it before saving. This happens even if your unlock code includes Datalab, so that you have a key that also works for PDF tagging. If you cancel, you stay on the PDF page and can choose something else.
+If you choose Marker and haven't entered your own Datalab key, the wizard walks you through getting one: it opens Datalab's site, you paste the key, and Fido tests it before saving. If you cancel, you stay on the PDF page and can choose something else.
 
 ## The last page
 
