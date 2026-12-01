@@ -2,6 +2,13 @@
 
 Fido can use AI for image descriptions, headings, metadata, language detection and PDF conversion. There are many ways to provide that AI: a DAISY unlock code, your organisation's own service, a cloud provider's API key, an OpenRouter account, a model on your own network, or a model built into Fido. The **Set up AI** wizard helps you choose the right one without needing to know the jargon. If you have no API key at all, it can connect Fido to OpenRouter for you in your web browser, with nothing to copy and paste.
 
+## Which route is right for me?
+
+- **No key and new to AI services:** choose **Connect with OpenRouter**. It is the simplest route, with nothing to copy and paste.
+- **You already have a key from an AI provider:** choose **Yes, enter my key**.
+- **Your organisation provides AI:** choose your organisation's service and ask your IT team for the address and key.
+- **Your documents must stay on your computer:** choose **Keep documents local**, then LM Studio, Ollama or Fido's built-in AI.
+
 ## How it works
 
 The wizard asks one question per page. Each answer is a large button with a second line explaining what it means. Many answers finish the setup early, so most people see only two to four pages. At any point you can choose **Back**, or **Set up later** to close the wizard. Nothing is committed until you have connected something successfully.
