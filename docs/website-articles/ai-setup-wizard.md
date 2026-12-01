@@ -2,6 +2,13 @@
 
 Fido can use AI for image descriptions, headings, metadata, language detection and PDF conversion. There are many ways to provide that AI: a DAISY unlock code, your organisation's own service, a cloud provider's API key, an OpenRouter account, a model on your own network, or a model built into Fido. The **Set up AI** wizard helps you choose the right one without needing to know the jargon. If you have no API key at all, it can connect Fido to OpenRouter for you in your web browser, with nothing to copy and paste.
 
+## Which route is right for me?
+
+- **No key and new to AI services:** choose **Connect with OpenRouter**. It is the simplest route, with nothing to copy and paste.
+- **You already have a key from an AI provider:** choose **Yes, enter my key**.
+- **Your organisation provides AI:** choose your organisation's service and ask your IT team for the address and key.
+- **Your documents must stay on your computer:** choose **Keep documents local**, then LM Studio, Ollama or Fido's built-in AI.
+
 ## How it works
 
 The wizard asks one question per page. Each answer is a large button with a second line explaining what it means. Many answers finish the setup early, so most people see only two to four pages. At any point you can choose **Back**, or **Set up later** to close the wizard. Nothing is committed until you have connected something successfully.
@@ -57,20 +64,24 @@ After you connect a key, OpenRouter or a server, the wizard asks how Fido should
 - Fido's built-in PDF conversion on your computer (reads scans, sends nothing anywhere, one-off download)
 - Basic conversion without AI (fast and private, but only for PDFs that already contain text)
 
-If you choose Marker and haven't entered your own Datalab key, the wizard walks you through getting one: it opens Datalab's site, you paste the key, and Fido tests it before saving. This happens even if your unlock code includes Datalab, so that you have a key that also works for PDF tagging. If you cancel, you stay on the PDF page and can choose something else.
+If you choose Marker and haven't entered your own Datalab key, the wizard walks you through getting one: it opens Datalab's site, you paste the key, and Fido tests it before saving. If you cancel, you stay on the PDF page and can choose something else.
 
 ## The last page
 
-The wizard finishes by listing what Fido will use for each kind of task, and says where your documents will go: to a named cloud provider, to your organisation's server, or nowhere because they stay on your computer. If you chose Marker, it also says that PDFs are sent to Datalab to be converted. If you entered an unlock code but would rather keep documents local, there is a **Use a different option** button.
+The wizard finishes by listing what Fido will use for each kind of task, and says where your documents will go: to a named cloud provider, to your organisation's server, or nowhere because they stay on your computer. If you chose Marker, it also says that PDFs are sent to Datalab to be converted.
 
 Everything the wizard sets is an ordinary Fido setting, so you can review or change any of it later in Settings. Other specialist PDF services, such as Mistral OCR, can be added there too.
 
+## Your agreement is with the provider
+
+DAISY has no legal or financial interest in the AI services you choose to use with Fido. Any agreement, account, payment or terms of use is between you and the company that provides the service, whether that is OpenRouter, Datalab, a cloud AI provider, or your own organisation. DAISY doesn't receive money from them. The wizard is there to help you get up and running quickly, so you can get on with making accessible content. Please read each provider's terms, including how it handles your data, before you rely on it.
+
 ## Keeping an eye on costs
 
-- **OpenRouter:** in Settings, the **Check usage** button next to your OpenRouter key shows what Fido's key has spent and its remaining limit, with a link to OpenRouter's credits page. It only works with your own key, not one that comes with an unlock code.
+- **OpenRouter:** in Settings, the **Check usage** button next to your OpenRouter key shows what Fido's key has spent and its remaining limit, with a link to OpenRouter's credits page.
 - **Datalab:** Datalab shows usage and remaining credit only on its own website, so the **Check usage** button next to your Datalab key in Settings opens Datalab's dashboard.
 - **After a Marker conversion**, the cost report shows what Datalab actually charged for that PDF, not an estimate.
-- **If your Datalab credit runs out**, Fido says so plainly and offers to open Datalab's dashboard to add credit. If the Datalab key came with your unlock code, Fido suggests contacting whoever gave you the code, or entering your own key in Settings.
+- **If your Datalab credit runs out**, Fido says so plainly and offers to open Datalab's dashboard to add credit.
 
 ## Accessibility
 
