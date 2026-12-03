@@ -28,6 +28,15 @@ The articles that describe how Fido works are kept in this repository so that co
 -	[Adding Print Page Numbers to EPUB 3 from a Source PDF: How Fido Approaches It](docs/website-articles/epub-page-numbers-from-pdf.md)
 -	[Using Computer Vision to Map Print Page Numbers in PDFs: How Fido Approaches It](docs/website-articles/page-number-detection-and-page-mapping.md)
 
+Research findings and investigations from the [AI Special Interest Group](https://daisy.org/activities/projects/ai-special-interest-group/):
+
+-	[PDF Conversions Put to the Test](docs/website-articles/pdf-conversions-put-to-the-test.md)
+-	[Can a Vision LLM Faithfully Transcribe Two Million Words?](docs/website-articles/vision-llm-transcription-fidelity.md)
+-	[Recipe for Success – Ingredients for Generating Image Descriptions with AI](docs/website-articles/image-descriptions-recipe-for-success.md)
+-	[Improving Image Descriptions Through Classification](docs/website-articles/image-classification-for-descriptions.md)
+-	[Detecting Language to Drive Accessible Document Workflows](docs/website-articles/language-detection.md)
+-	[Using AI to Support Quality Assurance of Images and Alt Text in Accessible Publications](docs/website-articles/image-and-alt-text-quality-assurance.md)
+
 To suggest a change, open a pull request against `main`. To report a problem or propose a new article, open an issue.
 
 ## Questions and Answers
